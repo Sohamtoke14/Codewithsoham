@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soham World Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav>
+        <h1 class="logo">
+            Soham  World</h1>
+        <ul id="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="menuBtn">☰</button>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h2>Discover Beautiful Places</h2>
+    <p>Travel the world with us</p>
+    <button onclick="changeHero()">Explore Now</button>
+</section>
+
+<!-- Destinations -->
+<section id="destinations" class="destinations">
+    <h2>Popular Destinations</h2>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <h3>Maldives</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+        <h3>Paris</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1549887534-3ec93abae3c4">
+        <h3>Dubai</h3>
+    </div>
+
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery">
+    <h2>Travel Gallery</h2>
+    <div class="gallery-container">
+        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" class="img-box">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" class="img-box">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d" class="img-box">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1" class="img-box">
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Plan Your Trip</h2>
+    <input type="text" id="name" placeholder="Your Name">
+    <button onclick="bookTrip()">Book Now</button>
+</section>
+
+<footer>
+    <p>© 2026 ExploreWorld Travel</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

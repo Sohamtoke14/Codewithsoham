@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #0a0a0a;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: black;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Destinations */
+.destinations {
+    text-align: center;
+    padding: 40px;
+}
+
+.card {
+    display: inline-block;
+    margin: 15px;
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card img {
+    width: 250px;
+    height: 180px;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+/* Gallery */
+.gallery {
+    padding: 40px;
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.img-box {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+/* 🔥 Attractive Hover Effect */
+.img-box:hover {
+    transform: scale(1.2) rotate(3deg);
+    box-shadow: 0 0 25px cyan;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 40px;
+}
+
+button {
+    padding: 10px 20px;
+    background: cyan;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .gallery-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
